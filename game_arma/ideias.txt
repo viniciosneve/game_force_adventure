@@ -1,0 +1,24 @@
+-fazer com que a arma impeça de receber pentes com tamanhos de balas
+especificas, mesmo sendo do mesmo tipo
+
+Bala fina → entre 5 a 7 mm
+Bala grossa → entre 10 a 13 mm
+
+-teremos alguns tipo de itens:
+equipamentos (itens que podem ser vestido)
+consumiveis (itens que são consumido pelo persongame, seja bebendo, comendo)
+aplicaveis (itens que são aplicados no corpo como bandeides, siringas, pomadas)
+armas (itens que podem ser usados para combate)
+ferramentas (itens utilizados para construi, desmontar ou modificar)
+munição (objetos que devem ser usados em conjuntos com alguns itens de combate)
+fraquimentos (itens que quando mesclados se torna um item de outra classe)
+
+We should develop tutorials that teach players how to play the game and use some mechanics, and use that to implement other mechanics.
+
+The first map teaches how to move on the one, pick up a key on the floor, and use it in the door.
+
+The second map shows the first enemy that moves in a standard way, and when you are in front of the enemy, it takes you back to the start, so you need to walk in your blind spot.
+
+The next map should teach picking up equipment on the floor and equipping it, forcing us to create equipment to be used.
+
+Next, create weapons that will be used against the enemy and the player.
